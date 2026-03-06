@@ -1,5 +1,3 @@
-# Spawn Points
-
 Spawn points define where players start when a level begins. These are configured using the `PlayerStart` and `STriggerPlayerStart` actors.
 
 ## PlayerStart
