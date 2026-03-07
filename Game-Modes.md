@@ -101,6 +101,8 @@ SMission
 
 `GameMode` - Assign the game mode. Use `GM_Multi` for Story mode.
 
+`MinimumObjectives` - The number of objectives the Spy team must neutralize to win the match in Story mode.
+
 `Objectives` - Link all `SObjective` actors to this `SMission` by adding them to the Objectives list using the `Add` button and typing each objective's exact name.
 
 ### Sector Maps
