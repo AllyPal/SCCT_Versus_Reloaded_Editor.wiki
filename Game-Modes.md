@@ -31,7 +31,7 @@ Edit the properties by pressing `F4` while the actor is selected, or by right-cl
 > [!NOTE]
 > The `CaptureTime` property does **not** affect `SComputerObjectiveTrigger` actors. Only `DominationCaptureTime` needs to be set.
 
-Finally, create a new `SObjective` and add this `SComputerObjectiveTrigger` to its Triggers field.
+To finish setting up this objective, link it to an `SObjective`. Refer to the [SObjective](#sobjective) section for instructions.
 
 ## SFlag
 `SFlag` is used for hard disk objectives. The hard disk must be extracted into a drop zone (`SFlagDropZone`).
@@ -43,6 +43,8 @@ Finally, create a new `SObjective` and add this `SComputerObjectiveTrigger` to i
 `ResetTime` - Time before the disk resets to its original location if it is dropped.
 
 `TriggerName` - Name of the objective trigger, displayed on the HUD (e.g. `<TriggerName> : Data stolen`).
+
+To finish setting up this objective, link it to an `SObjective`. Refer to the [SObjective](#sobjective) section for instructions.
 
 ### SFlagDropZone
 `SFlagDropZone` is used for drop zones for hard disk (`SFlag`) objectives. Place an `SFlagDropZone` in the level. Link it via the `DropZone` field on a `SFlag`. No properties need to be configured on `SFlagDropZone`.
@@ -56,6 +58,7 @@ Finally, create a new `SObjective` and add this `SComputerObjectiveTrigger` to i
 
 `TriggerName` - Name of the objective trigger, displayed on the HUD (e.g. `<TriggerName> : Under attack`).
 
+To finish setting up this objective, link it to an `SObjective`. Refer to the [SObjective](#sobjective) section for instructions.
 
 ## SObjective
 Each objective in a level is managed by an `SObjective`. All objective triggers (`SComputerObjectiveTrigger`, `SFlag`, `SBombTargetObjectiveTrigger`) must be linked to an `SObjective` to appear in-game.
