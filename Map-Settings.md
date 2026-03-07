@@ -1,4 +1,4 @@
-`SMapSettings` stores session parameters such as match length, team lives, respawn time, briefing text, and textures for the lobby thumbnail, briefing screen, and loading screens. These settings are generated automatically when the map is built.
+`SMapSettings` stores session parameters such as match length, team lives, respawn time, briefing text, and textures for the map thumbnail, briefing screen, and loading screens. These settings are generated automatically by the editor when the map is saved.
 
 To access the map settings, right-click an empty space in the map and select `Map Settings` from the context menu.
 
@@ -55,7 +55,7 @@ Add one entry for each game mode:
 `TimeLimit` - Match length in minutes. Supported values: 0 (infinite) – 20 minutes.
 
 ## ModesStrings
-`ModesString` is an array containing the text strings for the three supported game modes: Story, Disk Hunt, and Deathmatch. Each entry corresponds to the same index in the `Modes` array.
+`ModesStrings` is an array containing the text strings for the three supported game modes: Story, Disk Hunt, and Deathmatch. Each entry corresponds to the same index in the `Modes` array.
 
 `ExplicationModeSentry` - Describes the main objective for the Mercenary team based on the game mode.
 
@@ -70,17 +70,55 @@ Add one entry for each game mode:
 `LegendModeInBriefSpy` - This text is not displayed in-game on the PC version. It simply describes the game mode and is identical for both teams on all maps. You can leave it empty or copy the Ubisoft standard text.
 
 | Game Mode  | LegendModeInBriefSpy / LegendModeInBriefSentry |
-| ---------- | ---- |
+| ---------- | ---------------------------------------------- |
 | Story      | The spies must accomplish a certain number of mission objectives. The objectives can be of three kinds. The Mercenaries must prevent them or eliminate the spies. |
 | Disk Hunt  | The spies must go through the level and collect a certain number of disks. The Mercenaries must prevent them or eliminate the spies. |
 | Deathmatch | Both spies and mercenaries must eliminate the opposing team. |
 
 <img width="800" height="344" alt="image" src="https://github.com/user-attachments/assets/68940375-9cb1-4caa-9314-8b4a3dd936b4"/>
 
-After completing all your Map Settings, save and exit the map in the editor. This will generate your `SMapSettings` file, which is saved at:
+## Textures
+Four textures are stored inside your `SMapSettings`. These textures are used for the map thumbnail, briefing screen, and loading screens.
+
+> [!NOTE]
+> Textures should be prepared in **DirectDraw Surface (`.dds`) format** using **DXT compression** before importing them into the editor.
+>
+> You can also use **uncompressed RGBA8 textures** in **Targa (`.tga`) format**, but this is generally not recommended due to the significantly larger file size compared to DXT-compressed `.dds` textures.
+
+
+<img width="362" height="282" alt="Import Texture" src="https://github.com/user-attachments/assets/d52cae3e-4370-4f99-be1a-e3a740d0f439"/>
+
+When importing your texture:
+- **Package** should be `<MapName>-i`. For example, if working on the `AquaD.sdc` map file, enter `AquaD-i`.
+- **Group** should be left blank.
+- **Name** should be one of the following depending on what you are importing: `Menu`, `Briefing`, `LoadingATT0`, or `LoadingDEF0`.
+
+| Usage | Filename | Resolution | Compression |
+|--------|--------|-----------|-------------|
+| Map thumbnail | `Menu` | 256x256 | DXT5 |
+| Briefing screen | `Briefing` | 256x256 | DXT5 |
+| Spy loading screen | `LoadingATT0` | 512x512 | DXT1 |
+| Mercenary loading screen | `LoadingDEF0` | 512x512 | DXT1 |
+
+The `Menu` and `Briefing` textures are typically imported as **alpha** textures (`bAlphaTexture=True`) using **DXT5 compression**.
+
+If you forget to enable **Alpha** when importing the `Menu` or `Briefing` textures, you can open the texture properties and manually set `bAlphaTexture=True`.
+
+<img width="682" height="628" alt="Menu Texture Properties" src="https://github.com/user-attachments/assets/ef77b923-583d-4586-ac80-72137082f70a"/>
+
+
+> [!TIP]
+> The `Menu` texture uses a specific fade mask around the edges. To match the Ubisoft standard, apply the alpha mask shown below to your thumbnail before importing it into the editor.
+>
+> <img width="256" height="256" alt="SCCT Menu AlphaMask" src="https://github.com/user-attachments/assets/12317ec6-7ead-49ca-bc80-e2f48486816a"/>
+
+
+
+
+After completing all your Map Settings, save the texture package containing your textures, then save and exit the map in the editor. This will generate your `SMapSettings` file, which is saved at:
 ```
 Packages\Textures\<MapName>-i.utc
 ```
 
 > [!TIP]
-> When saving and exiting the map, the editor may also create a file with the same name but with the extension `-i.utx`. This file is not used by the game and can be safely ignored. As good practice, delete the `-i.utx` file and keep only the `-i.utc` version.
+> When saving your `SMapSettings` textures, the editor may also create a file with the same name but with the extension `-i.utx`. This file is not used by the game and can be safely ignored. As good practice, delete the `-i.utx` file and keep only the `-i.utc` version.
