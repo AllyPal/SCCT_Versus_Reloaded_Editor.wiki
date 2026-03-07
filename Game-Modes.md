@@ -98,7 +98,7 @@ SMission
 
 `GameMode` - Assign the game mode. Use `GM_Multi` for Story mode.
 
-`Objectives` - Link all `SObjective` actors to this `SMission` by adding them to the Objectives list using the Add button and typing each objective's exact name.
+`Objectives` - Link all `SObjective` actors to this `SMission` by adding them to the Objectives list using the `Add` button and typing each objective's exact name.
 
 ### Sector Maps
 Linear sector maps (e.g., Orphanage, Station, Missile Strike) use multiple `SMission` actors, one for each sector. This allows objectives to activate sequentially as the player progresses through the map.
