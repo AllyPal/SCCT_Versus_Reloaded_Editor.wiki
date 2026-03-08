@@ -1,3 +1,4 @@
+## Table of Contents
 - [Home](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki)
 - [Spawn Points](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Spawn-Points)
 - [Game Modes](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Game-Modes)
