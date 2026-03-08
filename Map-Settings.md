@@ -78,7 +78,7 @@ Add one entry for each game mode:
 <img width="800" height="344" alt="image" src="https://github.com/user-attachments/assets/68940375-9cb1-4caa-9314-8b4a3dd936b4"/>
 
 ## Textures
-Four textures are stored inside your `SMapSettings`. These textures are used for the map thumbnail, briefing screen, and loading screens.
+4 textures are stored inside your `SMapSettings`. These textures are used for the map thumbnail, briefing screen, and loading screens.
 
 > [!NOTE]
 > Textures should be prepared in **DirectDraw Surface (`.dds`) format** using **DXT compression** before importing them into the editor.
