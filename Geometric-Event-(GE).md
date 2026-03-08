@@ -5,7 +5,7 @@ To add or edit GEs in the editor, enter GE Mode by clicking the GE button in the
 
 <img width="66" height="196" alt="Geometric Event" src="https://github.com/user-attachments/assets/dd928308-e98d-4434-94a8-73aec979f643"/>
 
-While in GE Mode, Unreal functions are limited; you can only view and edit geometric events and move the camera around the map.
+While in GE Mode, Unreal functions are limited; you can only view and edit Geometric Events and move the camera around the map.
 
 ## Creating GEs
 To add a GE, hold `Shift` and press the key corresponding to the event, then left-click on the edge of a brush or StaticMesh where you want the GE. Wireframe mode makes it easier to place GEs precisely on edges.
@@ -20,7 +20,7 @@ To add a GE, hold `Shift` and press the key corresponding to the event, then lef
 | Fence            | `Shift + F`      |
 
 ## Editing GEs
-You can select geometric events by clicking on them or dragging a selection box around them; you can edit them by selecting and moving their vertices.
+You can select Geometric Events by clicking on them or dragging a selection box around them; you can edit them by selecting and moving their vertices.
 
 > [!TIP]
 > You can toggle the visibility of Geometric Events with the `G` key even if you are not in GE Mode. This is useful for modifying existing GEs. You can select, delete, or duplicate existing GEs, but you cannot add new GEs without entering GE Mode.
@@ -41,7 +41,6 @@ To add a Ledge Grab GE, you must be in GE Mode. Hold `Shift + L` and left-click 
 | 320 units   | Maximum ledge height the Spy can grab from a stationary position |
 | 448 units   | Maximum ledge height a Spy can grab if running and jumping; the move may be less smooth, so smaller heights are preferable |
 | 512 units   | Required height for a coop move; allows two Spies to cooperate to reach a high platform. The second Spy needs an empty space 144 units deep on the platform |
-
 
 #### Climbable Obstacles and Ledge Surfaces
 | Measurement | Description |
@@ -122,15 +121,40 @@ Vertical pipes can be connected to ziplines by snapping vertices at the same pos
 The Fence GE allows Spies to climb across the top of a fence.
 
 ### Making a Fence Climbable
-
 Climbable surfaces are defined by a flag in the texture, not by the GE itself.
 
 To set a texture as climbable, right-click on the texture and select `Properties`. Inside the `Echelon` category, set `bClimbable` to `1`. Re-save the texture package.
 
 <img width="682" height="628" alt="Texture Properties" src="https://github.com/user-attachments/assets/20e55894-8454-4516-b751-4c43ff7f6b8c"/>
 
-### Adding a Fence GE
-
+### Placing a Fence GE
 To add a Fence GE, enter GE Mode, hold `Shift + F`, and left-click on the edge at the top of the fence.
 
 <img width="274" height="283" alt="Fence GE Example" src="https://github.com/user-attachments/assets/3dd04ef1-6dc9-4dd2-a282-82bfe9c3eac1"/>
+
+### GE Activation Masks
+GE activation masks allow GEs to be enabled or disabled during gameplay. This is used when level geometry changes, such as when an object is destroyed, moved, or becomes climbable later in the match.
+
+To make a GE dynamic, it must be assigned a GE ID. Right-click a GE and hover over `Set GE ID` in the context menu.
+
+<img width="720" height="360" alt="Set GE ID" src="https://github.com/user-attachments/assets/0a824ebb-9d4b-41f3-bf9b-16a86e2b5595"/>
+
+For example, assign ID `1` to the initial set of GEs. When the object is destroyed, those GEs can be disabled and another set of GEs with a different ID (for example `2`) can be enabled instead.
+
+### SGETrigger
+`SGETrigger` is an actor that allows GE activation masks to be enabled or disabled during gameplay.
+
+<img width="480" height="456" alt="SGETrigger Properties" src="https://github.com/user-attachments/assets/948dfd1f-f155-4634-a20e-233bd6619506"/>
+
+`bToggle` - Determines how the GE mask behaves when the trigger is activated. If `True`, the trigger toggles the GE mask on or off each time it is triggered. If `False`, the trigger always enables the GE mask when activated.
+
+`GEMask` - The GE activation mask affected by the trigger. This value must match the GE ID assigned using `Set GE ID`. The trigger affects all GEs that use the specified mask.
+
+### Level Properties
+You can set which GE mask is active when the level begins.
+
+To access the level properties, press `F6` or right-click an empty space in the map and select `Level Properties` from the context menu.
+
+`GEActivationMask` - Determines which GE mask is active when the level begins. GEs with no ID assigned are always enabled.
+
+<img width="480" height="704" alt="Level Properties" src="https://github.com/user-attachments/assets/400825e9-6c30-43a6-94bb-32c9ce6ff48a"/>
