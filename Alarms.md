@@ -8,7 +8,7 @@ Detectors send a Trigger event when they detect a player. If the `SAlarm` has a 
 ## SAlarm
 `SAlarm` is an invisible actor that controls alarm behavior. When triggered, it can display messages, lock doors or objectives, and trigger additional events.
 
-<img width="480" height="616" alt="SAlarm Properties" src="https://github.com/user-attachments/assets/7957de78-27d9-4d86-ae34-df6d2061a5bd" />
+<img width="480" height="616" alt="SAlarm Properties" src="https://github.com/user-attachments/assets/7957de78-27d9-4d86-ae34-df6d2061a5bd"/>
 
 | Property | Description |
 |----------|-------------|
@@ -36,7 +36,7 @@ Detectors can be temporarily disabled by Spies using chaff or sticky shockers (t
 ### SLaserTrigger
 `SLaserTrigger` projects a laser beam forward from any surface it is placed on. If a player crosses the beam, the laser sends its event and triggers the alarm.
 
-<img width="480" height="930" alt="SLaserTrigger Properties" src="https://github.com/user-attachments/assets/8e19afcd-85ce-400a-b21c-e7c5499128ff" />
+<img width="480" height="930" alt="SLaserTrigger Properties" src="https://github.com/user-attachments/assets/8e19afcd-85ce-400a-b21c-e7c5499128ff"/>
 
 | Property | Description                                                                                             |
 |----------|---------------------------------------------------------------------------------------------------------|
@@ -63,19 +63,19 @@ Detectors can be temporarily disabled by Spies using chaff or sticky shockers (t
 ### SVolumetricSensor
 `SVolumetricSensor` detects players inside one or more defined volumes. When a player enters a volume, the sensor sends its event to trigger the alarm.
 
-<img width="480" height="568" alt="SVolumetricSensorProperties" src="https://github.com/user-attachments/assets/4d374782-cbcf-4de2-b8a7-46bac85248d9"/>
+<img width="480" height="568" alt="SVolumetricSensor Properties" src="https://github.com/user-attachments/assets/4d374782-cbcf-4de2-b8a7-46bac85248d9"/>
 
 
 | Property | Description |
 |----------|--------------------------------------------------------------------------------------------|
 | `DetectedClass` | Actor type detected by the sensor. Default is Spy (`SPawnAttaque`), but it can be changed to Mercenary (`SPawnDefense`). To detect both teams, use `SBasePawn`.                                                                            |
-| `DetectionDelay` | Time a player must remain inside the volume before the sensor triggers its event. If this value is higher, a player can briefly pass through the volume without triggering the alarm.                                           |
+| `DetectionDelay` | Time a player must remain inside the volume before the sensor triggers its event. If this value is higher, a player can briefly pass through the volume without triggering the alarm.                                                        |
 | `MinDetectedVelocity` | Minimum player movement speed required for detection while inside the volume. |
 | `Volumes` | List of `Volume` actors used as detection areas for this sensor.                          |
 
 To create a `Volume`, position and size the builder brush where you want the volume, then click the `Volume` button in the left toolbar and select `Volume`. The new volume will match the builder brush's size and location.
 
-<img width="222" height="212" alt="image" src="https://github.com/user-attachments/assets/14cc2576-bcbb-4000-bae7-2623230c658a"/>
+<img width="222" height="212" alt="Volume" src="https://github.com/user-attachments/assets/14cc2576-bcbb-4000-bae7-2623230c658a"/>
 
 > [!TIP]
 > You can toggle the visibility of volumes in the editor by pressing `O`.
