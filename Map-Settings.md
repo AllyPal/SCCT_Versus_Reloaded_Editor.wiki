@@ -44,15 +44,15 @@ Add one entry for each game mode:
 
 `NumDisksMax` - Disk Hunt only. Maximum number of disks that can be selected as active. This is typically set to the total number of `SDisk` actors placed in the map.
 
-`RespawnTime` - Respawn time in seconds. Supported values: 5–15 seconds.
+`RespawnTime` - Respawn time in seconds. Supported values: 5-15 seconds.
 
 `ScoreLimit` - Disk Hunt only. Number of disks required to win the match.
 
-`SentriesLives` - Number of lives for the Mercenary team. Supported values: 0 (infinite) – 10.
+`SentriesLives` - Number of lives for the Mercenary team. Supported values: 0 (infinite) - 10.
 
-`SpiesLives` - Number of lives for the Spy team. Supported values: 0 (infinite) – 10.
+`SpiesLives` - Number of lives for the Spy team. Supported values: 0 (infinite) - 10.
 
-`TimeLimit` - Match length in minutes. Supported values: 0 (infinite) – 20 minutes.
+`TimeLimit` - Match length in minutes. Supported values: 0 (infinite) - 20 minutes.
 
 ## ModesStrings
 `ModesStrings` is an array containing the text strings for the three supported game modes: Story, Disk Hunt, and Deathmatch. Each entry corresponds to the same index in the `Modes` array.
