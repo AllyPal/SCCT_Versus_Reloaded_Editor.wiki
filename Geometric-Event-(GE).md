@@ -132,7 +132,7 @@ To add a Fence GE, enter GE Mode, hold `Shift + F`, and left-click on the edge a
 
 <img width="274" height="283" alt="Fence GE Example" src="https://github.com/user-attachments/assets/3dd04ef1-6dc9-4dd2-a282-82bfe9c3eac1"/>
 
-### GE Activation Masks
+## GE Activation Masks
 GE activation masks allow GEs to be enabled or disabled during gameplay. This is used when level geometry changes, such as when an object is destroyed, moved, or becomes climbable later in the match.
 
 To make a GE dynamic, it must be assigned a GE ID. Right-click a GE and hover over `Set GE ID` in the context menu.
