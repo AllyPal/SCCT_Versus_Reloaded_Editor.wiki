@@ -1,7 +1,7 @@
 An alarm system requires two types of actors:
 
-- `SAlarm` – the alarm controller.
-- Detectors – actors that detect players and trigger the alarm.
+- `SAlarm` - the alarm controller.
+- Detectors - actors that detect players and trigger the alarm.
 
 Detectors send a Trigger event when they detect a player. If the `SAlarm` has a matching `Tag`, the alarm will activate.
 
