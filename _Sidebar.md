@@ -9,3 +9,4 @@
 - [Alarms](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Alarms)
 - [Movers](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Movers)
   - [Elevators](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Elevators)
+- [Lighting](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Lighting)
