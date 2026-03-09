@@ -128,4 +128,4 @@ Special Behaviors allow a mover to react differently depending on which actor tr
 |------------------|----------------------------------------------------------------------------------------------------------------------------|
 | `EventFromActor` | If the mover is triggered by this actor, it will use the associated Special Behavior settings instead of the default ones. |
 
-For example, you could make a hacking panel keep a door open longer than if the same door was triggered by a `SPresenceTrigger`.
+For example, a hacking panel or button (`SInterrupteur`) could keep a door open longer than if the same door was triggered by a `SPresenceTrigger`.
