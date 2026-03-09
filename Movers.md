@@ -1,4 +1,4 @@
-A `Mover` is a special `StaticMeshActor` that can move during gameplay. Movers are commonly used for doors, elevators, moving platforms, rotating fans, gears, and other animated level elements.
+A `Mover` is a special `StaticMeshActor` that can move during gameplay. Movers are commonly used for doors, moving platforms, rotating fans, and other animated level elements.
 
 Movers move along a predefined path made up of keyframes. Each keyframe stores the mover's position and rotation. During gameplay, the mover transitions between these keyframes when triggered.
 
