@@ -62,12 +62,12 @@ You can create additional keyframes the same way by selecting another key and mo
 
 
 ### MoverEncroachType
-| Value                         | Behavior                                                                      |
-|-------------------------------|-------------------------------------------------------------------------------|
-| `ME_StopWhenEncroach`         | Stops moving if something blocks it.                                          |
-| `ME_ReturnWhenEncroach`       | Reverses direction when blocked.                                              |
-| `ME_CrushWhenEncroach`        | Continues moving and crushes anything blocking it, instantly killing players. |
-| `ME_WaitAndRetryWhenEncroach` | If the mover hits something, it returns to the previous keyframe and tries again until the obstruction clears.                                                                                                         |
+| Value                         | Behavior                                                                                                       |
+|-------------------------------|----------------------------------------------------------------------------------------------------------------|
+| `ME_StopWhenEncroach`         | Stops moving if something blocks it.                                                                           |
+| `ME_ReturnWhenEncroach`       | If the mover hits something, it returns to the previous keyframe.                                              |
+| `ME_CrushWhenEncroach`        | Continues moving and crushes anything blocking it, instantly killing players.                                  |
+| `ME_WaitAndRetryWhenEncroach` | If the mover hits something, it returns to the previous keyframe and tries again until the obstruction clears. |
 
 > [!TIP]
 > For doors, `ME_WaitAndRetryWhenEncroach` is usually the best default.
