@@ -20,7 +20,7 @@ To add a Static Light, simply right-click in the viewport, and select `Add Light
 ### Lighting Properties
 | Property                 | Description                                                                                            |
 |--------------------------|--------------------------------------------------------------------------------------------------------|
-| `bActorShadows`          | Enables the classic projector shadow cast by the Spy and Mercenary.                                    |
+| `bActorShadows`          | Enables the projector shadow cast by the Spy and Mercenary.                                            |
 | `bAffectOwnZoneOnly`     | Limits the light to only affect actors within its current zone.                                        |
 | `bApplyToInGameLighting` | Allows the light to affect gameplay actors (anything other than `StaticMeshActors`, which use baked lighting by default through `bStaticLighting=True`).                                                                                                    |
 | `bApplyToStaticLighting` | Allows the light to contribute to baked lighting for BSP and `StaticMeshActors`.                       |
