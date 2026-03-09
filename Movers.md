@@ -72,7 +72,7 @@ You can create additional keyframes the same way by selecting another key and mo
 > [!TIP]
 > For doors, `ME_WaitAndRetryWhenEncroach` is usually the best default.
 >
-> It prevents doors from being bumped by a player and then remaining open for the rest of the game until someone re-triggers them. Instead, the door will automatically try to close again if something blocks it.
+> It prevents doors from being bumped by a player and then remaining open until someone re-triggers them. Instead, the door will automatically try to close again if something blocks it.
 
 
 
