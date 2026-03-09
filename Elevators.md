@@ -1,5 +1,7 @@
+Elevators in your level are handled primarily using the `SLift` actor, a specialized `Mover` that manages floor positions, doors, and switches automatically.
+
 ## SLift
-`SLift` is a specialized `Mover` actor added in SCCT Versus to simplify creating elevators. It is created like a standard mover: select a StaticMesh, right-click the `Mover` button on the left toolbar for additional options, and choose `SLift`. `SLift` ensures doors stay synchronized with each floor and automatically activates the correct switches based on the elevator's position.
+`SLift` is created like a standard mover: select a StaticMesh, right-click the `Mover` button on the left toolbar for additional options, and choose `SLift`. It ensures doors stay synchronized with each floor and automatically activates the correct switches based on the elevator's position.
 
 > [!NOTE]
 > If you create an `SLift` using the Actor Browser and right-click in the viewport to select `Add SLift Here`, it will spawn with the default actor sprite. You will need to open its properties, go to the `Display` category, assign a `StaticMesh` for the elevator, and set `DrawType` to `DT_StaticMesh`.
