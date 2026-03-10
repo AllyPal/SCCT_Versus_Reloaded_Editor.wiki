@@ -30,18 +30,15 @@ Several trigger modes define how actors send or respond to events.
 
 
 #### TriggerToggle
-
 Actors in `TriggerToggle` mode change state each time they receive a Trigger event. For example, a button controlling a machine sends a Trigger event, and the machine toggles ON or OFF every time it is received. Pressing the button repeatedly alternates the machine between ON and OFF, and multiple switches can safely send the same Trigger event without causing synchronization issues.
 
 #### TriggerControl
-
 Actors in `TriggerControl` mode respond differently to Trigger and Untrigger events: a Trigger event turns the actor ON, while an Untrigger event turns it OFF. This ensures the actor always ends in the correct state and is especially useful when multiple actors must remain synchronized.
 
 #### UntriggerOnly
 Actors in `UntriggerOnly` mode send only Untrigger events. This is commonly used for reset behavior. For example, a normal switch may send Trigger events to turn a machine ON, while a reset switch sends Untrigger events to force it OFF, guaranteeing that the machine is disabled regardless of its current state.
 
 #### Summary
-
 | Switch Type                   | Machine Type   | Description                                                  |
 |-------------------------------|----------------|--------------------------------------------------------------|
 | TriggerToggle                 | TriggerToggle  | Each press toggles the machine ON or OFF                     |
@@ -61,4 +58,3 @@ To set it up, create at least one `EventGroup` in the `Groups` section by pressi
 | `Event`  | Name of the event to send. Each SMagicEvent can send multiple events.                              |
 | `Type`   | Type of event to send: `Trigger`, `Untrigger`, `TriggerUntrigger` (alternates between Trigger and Untrigger, starting with Trigger), or `UntriggerTrigger` (alternates between Untrigger and Trigger, starting with Untrigger).                         |
 | `ValidOn`| Determines whether this event is sent when the SMagicEvent receives a `Trigger` or an `Untrigger`. |
-
