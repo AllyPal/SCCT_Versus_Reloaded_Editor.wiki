@@ -63,3 +63,43 @@ The `SGPOSound` category allows sounds to be assigned for different interactions
 | `BounceSound`     | Sound played when the object bounces.         |
 | `DestroySound`    | Sound played when the object is destroyed.    |
 | `TakeDamageSound` | Sound played when the object receives damage. |
+
+## STriggerLight
+`STriggerLight` is a dynamic light actor that can be turned on or off during gameplay. It is commonly used with `SGamePlayObject` actors to create lights that can be switched, damaged, or disabled.
+
+See [Dynamic Lights](Lighting#-dynamic-lights) for more information about how dynamic lighting works.
+
+Unlike the standard `Light` actor, `STriggerLight` is designed to respond to events and gameplay interactions.
+
+You can find `STriggerLight` in the **Actor Class Browser** under:
+```
+Actor
+└─ Light
+    └─ STriggerLight
+```
+
+
+> [!TIP]
+> When spawned, the light is automatically created as a Dynamic Light. The icon may display an **S** (Static Light) icon instead of the normal **D** (Dynamic Light) icon. This is only because the icon has not updated yet.
+>
+> To refresh the icons in your level, use:
+> `Tools` → `Update All Light Symbols`
+
+<img width="480" height="560" alt="STriggerLight Properties" src="https://github.com/user-attachments/assets/1dbef122-c81c-44c9-bfd8-f301d803d7f2"/>
+
+| Property                 | Description                                                                                                                                                                               |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `AssociatedShadowActors` | Rarely used. Allows assigning Static Mesh actors that simulate a baked shadow when the light is active. This was mainly used with UE2's Standard Dynamic Lights that do not cast shadows. |
+| `bInitiallyOn`           | Determines whether the light starts enabled when the level begins.                                                                                                                        |
+| `DistAlwaysVisibleIn`    | Distance at which the light becomes always visible.                                                                                                                                       |
+| `DistAlwaysVisibleOut`   | Distance at which the light stops being always visible.                                                                                                                                   |
+| `GzzzitSound`            | Sound played when the light is disabled due to damage or chaff. This sound does not play if the light is simply turned off through a trigger event.                                       |
+
+Like `SGamePlayObject`, `STriggerLight` has a `TriggerMethode` property under the `Interactions` category.  
+This determines which trigger method is sent when the light is triggered. See the [Trigger Methods](Events#trigger-methods) section in the Events page for more information.
+
+You can assign this `STriggerLight` to an `SGamePlayObject` using the `ObjectLights` field:
+
+<img width="480" height="644" alt="SGameplayObject ObjectLights" src="https://github.com/user-attachments/assets/40f590f9-35d2-4e0f-9d46-f633d572be65"/>
+
+When the `SGamePlayObject` is triggered or damaged, any lights listed in `ObjectLights` will toggle with it.
