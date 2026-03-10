@@ -103,6 +103,13 @@ Actor
 
 When you begin using the light, it spawns an Echelon Light, which is used to illuminate the area. You can configure the light in the `EchelonLighting` category of `SProjoFixe` properties. For more information, see [Echelon Lights](Lighting#echelon-lights). Constraints work the same way as with `SCamNetwork`; you can limit rotation to prevent full 360° movement.
 
+### Persistent Light Mode
+SCCT Versus Reloaded added the ability for `SProjoFixe` to keep its Echelon Light active even when a Mercenary is not using it.
+
+One limitation is that when a Mercenary enters the interaction radius, the light must temporarily turn off so the interaction prompt can appear.
+
+To enable this behavior, set `HitPoints=1` in the `SGPODamages` category.
+
 <img width="480" height="972" alt="SProjoFixe Properties" src="https://github.com/user-attachments/assets/7bd69918-ad06-437f-b881-89737d6fb587"/>
 
 | Property        | Description                                                                                                                            |
