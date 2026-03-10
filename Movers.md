@@ -74,7 +74,32 @@ You can create additional keyframes the same way by selecting another key and mo
 >
 > It prevents doors from being bumped by a player and then remaining open until someone re-triggers them. Instead, the door will automatically try to close again if something blocks it.
 
+### Mover Sounds
+Movers have sound settings that allow them to play sounds when opening, closing, or while moving.
 
+| Property           | Description                                                                      |
+|--------------------|----------------------------------------------------------------------------------|
+| `ClosedSound`      | Played when the mover finishes closing and arrives at its last keyframe.         |
+| `ClosingSound`     | Played when the mover begins closing and starts moving toward its last keyframe. |
+| `LoopSound`        | Sound that continuously loops.                                                   |
+| `MoveAmbientSound` | Optional ambient sound played while the mover is moving.                         |
+| `OpenedSound`      | Played when the mover finishes opening and arrives at its first keyframe.        |
+| `OpeningSound`     | Played when the mover begins opening and starts moving from its first keyframe.  |
+
+<img width="480" height="568" alt="Mover Sounds" src="https://github.com/user-attachments/assets/f5ce4448-5801-448b-ab33-11d6f372120d"/>
+
+### Mover Events
+Movers can send events when reaching specific states. **Closing** refers to moving toward `Key 0`, while **Opening** refers to moving from `Key 0` to another keyframe. The difference between `Closing`/`Closed` and `Opening`/`Opened` is the moment the event is triggered.
+
+<img width="480" height="552" alt="Mover Events" src="https://github.com/user-attachments/assets/fd4810a1-7a34-4388-a8ba-c017d3d178a1"/>
+
+| Property       | Description                                     |
+|----------------|-------------------------------------------------|
+| `ClosedEvent`  | Event triggered when the mover is fully closed. |
+| `ClosingEvent` | Event triggered when the mover begins closing.  |
+| `LoopEvent`    | Event triggered when the mover loops.           |
+| `OpenedEvent`  | Event triggered when the mover is fully opened. |
+| `OpeningEvent` | Event triggered when the mover begins opening.  |
 
 ## Trigger Behavior
 The `InitialState` property (found in the Object category) determines how a mover reacts when it receives trigger events.
