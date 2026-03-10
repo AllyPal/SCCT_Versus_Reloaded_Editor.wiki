@@ -29,7 +29,7 @@ Under the `Collision` category, set `bBlockActors=True` and `bBlockPlayers=True`
 ## SCamNetwork
 `SCamNetwork` is used for the Camera Network (Cam. Net.) gadget available to the Mercenary team, allowing them to view a set of cameras around the map. It is **critical** to include at least one `SCamNetwork` in your map; without any cameras, Mercenaries attempting to use the gadget will become softlocked.
 
-You can find `SCamNetwork` in the Actor Classes browser under:
+You can find `SCamNetwork` in the **Actor Class Browser** under:
 ```
 Actor
 └─ SBasicGamePlayObject
@@ -93,7 +93,7 @@ Simply place the actor where you want it in the map. No properties need to be ad
 ## SProjoFixe
 `SProjoFixe` is a spotlight actor that Mercenaries can control by moving its direction left, right, up, or down, similar to an `SCamNetwork`.
 
-You can find `SProjoFixe` in the Actor Classes browser under:
+You can find `SProjoFixe` in the **Actor Class Browser** under:
 ```
 Actor
 └─ SBasicGamePlayObject
