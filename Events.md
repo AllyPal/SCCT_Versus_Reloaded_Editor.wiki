@@ -58,3 +58,16 @@ To set it up, create at least one `EventGroup` in the `Groups` section by pressi
 | `Event`  | Name of the event to send. Each SMagicEvent can send multiple events.                              |
 | `Type`   | Type of event to send: `Trigger`, `Untrigger`, `TriggerUntrigger` (alternates between Trigger and Untrigger, starting with Trigger), or `UntriggerTrigger` (alternates between Untrigger and Trigger, starting with Untrigger).                         |
 | `ValidOn`| Determines whether this event is sent when the SMagicEvent receives a `Trigger` or an `Untrigger`. |
+
+## SMessageTrigger
+`SMessageTrigger` displays a large HUD message to both the Spy and Mercenary. It is primarily used in sector-based maps, for example, to notify players when a new sector is activated, such as "Go to Sector 2."
+
+
+<img width="480" height="488" alt="SMessageTrigger Properties" src="https://github.com/user-attachments/assets/d198f745-9a0b-4824-bf00-7f945a9d1bce"/>
+
+| Property      | Description                                                                        |
+|---------------|------------------------------------------------------------------------------------|
+| `DisplayTime` | Duration in seconds the message is displayed on the HUD.                           |
+| `MessageMerc` | Text displayed on the Mercenary HUD.                                               |
+| `MessageSpy`  | Text displayed on the Spy HUD.                                                     |
+| `Priority`    | Message priority when multiple messages are queued. Higher values are shown first. |
