@@ -91,7 +91,7 @@ SMission
 
 <img width="600" height="728" alt="SMission Properties" src="https://github.com/user-attachments/assets/c8407390-7d05-4830-8d28-a06ff8ca9236"/>
 
-`bChained` - Determines whether objectives are sequential (linear) or active simultaneously. If true, objectives are activated one by one like sector maps (e.g. Orphanage).
+`bChained` - Determines whether objectives are sequential (linear) or active simultaneously. If `True`, objectives activate one at a time, as in linear sector maps like Orphanage.
 
 `AtResetEvent` - You can trigger events at the beginning of a Story game with the `AtResetEvent` field in the Events section. This event will only be sent once, when the level is initialized after loading.
 
@@ -106,7 +106,7 @@ SMission
 `Objectives` - Link all `SObjective` actors to this `SMission` by adding them to the Objectives list using the `Add` button and typing each objective's exact name.
 
 ### Sector Maps
-Linear sector maps (e.g., Orphanage, Station, Missile Strike) use multiple `SMission` actors, one for each sector. This allows objectives to activate sequentially as the player progresses through the map.
+Linear sector maps, like Orphanage, use multiple `SMission` actors, one for each sector. This allows objectives to activate sequentially as the player progresses through the map.
 
 - Create a separate `SMission` for each sector. Set `GameMode` to `GM_Undefined` and assign the objectives for that sector.
 - Create a `SMission` for the overall Story mode. Set `GameMode` to `GM_Multi`. Add all sector `SMission` actors (Sector 1, Sector 2, Sector 3, etc.) to its Objectives list.
