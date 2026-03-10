@@ -11,7 +11,7 @@ A map can use any of these objective types individually, or combine multiple obj
 ## SComputerObjectiveTrigger
 `SComputerObjectiveTrigger` is used for computer objectives.
 
-To add an `SComputerObjectiveTrigger` to your map, first select the actor in the **Actor Classes** browser.
+To add an `SComputerObjectiveTrigger` to your map, first select the actor in the **Actor Class Browser**.
 
 <img width="640" height="520" alt="Actor Classes Browser" src="https://github.com/user-attachments/assets/853c8d26-f89f-4a67-bb8b-1bf9ca70ceb3"/>
 
