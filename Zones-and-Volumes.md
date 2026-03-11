@@ -10,6 +10,8 @@ This label will be displayed on the Spy and Mercenary's HUD if the player has `S
 ## Volume
 The `Volume` actor works the same as the standard Unreal Engine 2, just like `ZoneInfo`. However, if you need more precision for your location names on the HUD, you can create volumes around a single zone to display multiple location names.
 
+<img width="218" height="86" alt="Volume" src="https://github.com/user-attachments/assets/81b02818-d05d-4725-ac20-7768e257f7dc"/>
+
 To create a volume, shape and position it with the builder brush, then click the `Volume` button on the left toolbar and select `Volume`.
 
 <img width="480" height="476" alt="Volume Properties" src="https://github.com/user-attachments/assets/88fa3b40-a9a6-40ea-b816-010996cf3852"/>
