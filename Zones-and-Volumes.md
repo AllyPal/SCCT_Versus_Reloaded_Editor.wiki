@@ -35,12 +35,12 @@ Volumes always override the location name assigned from the `ZoneInfo` when the 
 | `bActive`      | Determines whether the damage volume is active. If not, it must be triggered via an event.                                                                                             |
 | `bToggle`      | If true, the volume toggles ON/OFF each time it is triggered; if false, it remains active once triggered.                                                                              |
 | `DamagedClass` | Specifies which class is affected: everyone (`SBasePawn`), Spies (`SPawnAttaque`), or Mercenaries (`SPawnDefense`).                                                                    |
-| `DamageType`   | The type of damage applied (e.g., generic (`SDTBase`), knockout (`SDamage_Charged`), taser (`SDTStickyShocker`), or fall (`SFell`)).                                                   |
+| `DamageType`   | The type of damage applied (e.g., generic: `SDTBase`, knockout: `SDamage_Charged`, taser: `SDTStickyShocker`, or fall: `SFell`).                                                   |
 | `HitPoints`    | The amount of damage applied to a player entering the volume.                                                                                                                          |
 | `Period`       | The interval, in seconds, at which the damage is reapplied while the player remains inside. For example, a `Period` of 1.0 means the player receives damage every second while inside. |
 
 ## ERainVolume
-`ERainVolume` is a volume used to create rain within a specific area. You need to carefully size and position the volume because the rain does not collide with geometry. If the volume intersects a surface, the rain will pass straight through it.
+`ERainVolume` is a volume used to create rain within a specific area. You need to carefully size and position the volume, as the rain does not collide with geometry. If the volume intersects a surface, the rain will pass straight through it.
 
 <img width="480" height="632" alt="ERainVolume Properties" src="https://github.com/user-attachments/assets/533c5373-6239-43b6-b5a5-00366b04a797"/>
 
