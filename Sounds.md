@@ -26,3 +26,13 @@ To trigger a song that will play when an event is triggered, you will use the `M
 | `bToggle`     | Toggles the sound ON or OFF each time the trigger is activated.    |
 
 The sound itself is assigned in the `Sound` category, just like a standard `AmbientSound` actor.
+
+## UAS Packages
+Ubisoft introduced a custom sound package called `.uas` that is used alongside the normal Unreal `.uax` sound packages. The standard `.uax` packages still store most regular sounds, including short ambient sounds that you would typically play using the `AmbientSound` actor. However, longer ambient tracks and music used by a level are stored in `.uas` packages instead. These packages contain audio encoded using Ogg Vorbis.
+
+Unfortunately, the version of UnrealEd that ships with the game does not include any tools for creating or modifying `.uas` packages, which means new ones cannot be created for custom maps. Because of this limitation, you must reuse an existing package from the stock game by copying it and renaming it to match your map.
+
+When a map loads, the engine automatically searches for a `.uas` package that matches the map's filename inside the `Sounds` directory. For example, if the map file is `AquaD.sdc`, the engine will attempt to load `Sounds\AquaD.uas`. Because the engine only searches for this single package associated with the map name, only one `.uas` package can be used per map.
+
+> [!TIP]
+> Even if your finished map does not use any audio from a `.uas` package, you should still copy `TME30.uas` and rename it to match your map. A `.uas` package is required for the sounds played when objectives are triggered and for the music that plays when winning or losing. `TME30.uas` is recommended simply because it is the smallest `.uas` package included with the game.
