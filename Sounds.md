@@ -36,3 +36,18 @@ When a map loads, the engine automatically searches for a `.uas` package that ma
 
 > [!TIP]
 > Even if your finished map does not use any audio from a `.uas` package, you should still copy `TME30.uas` and rename it to match your map. A `.uas` package is required for the sounds played when objectives are triggered and for the music that plays when winning or losing. `TME30.uas` is recommended simply because it is the smallest `.uas` package included with the game.
+
+### Referencing UAS Sounds
+
+Although the actual audio data is stored in `.uas` packages, the sounds are still referenced through standard `.uax` packages. This means that when you reference a sound in UnrealEd, it will appear to come from a `.uax` package even though the Ogg Vorbis audio is actually stored in the corresponding `.uas` package.
+
+For example, Aquarius references the following sounds:
+
+`Amb_Aqua.Ambiances.aqua_musicA`  
+`Amb_Aqua.Ambiances.aqua_musicB`
+
+<img width="480" height="456" alt="ZoneInfo Properties" src="https://github.com/user-attachments/assets/39baeaf0-02ef-433f-ad64-b5341955f788" />
+
+These sounds appear to belong to the `Amb_Aqua` package, but the actual audio data for them is stored in `AquaD.uas`. In other words, the `.uax` package contains the sound references while the `.uas` package contains the encoded audio data.
+
+Because the sound references exist in the `.uax` package, you can still assign these sounds in UnrealEd even if the corresponding `.uas` package is not present for your map. However, the sound will not actually play in the editor or in-game unless the correct `.uas` package is loaded.
