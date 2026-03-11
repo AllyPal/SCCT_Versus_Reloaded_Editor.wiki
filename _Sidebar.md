@@ -16,4 +16,5 @@
   - [Buttons and Hacking Panels](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Buttons-and-Hacking-Panels)
   - [Level Ingredients](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Level-Ingredients)
 - [Zones and Volumes](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Zones-and-Volumes)
+- [SoftBody Actors](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/SoftBody-Actors)
 - [Map Tutorials](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Map-Tutorials)
