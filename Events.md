@@ -71,3 +71,20 @@ To set it up, create at least one `EventGroup` in the `Groups` section by pressi
 | `MessageMerc` | Text displayed on the Mercenary HUD.                                               |
 | `MessageSpy`  | Text displayed on the Spy HUD.                                                     |
 | `Priority`    | Message priority when multiple messages are queued. Higher values are shown first. |
+
+## SShaker
+`SShaker` is an actor that triggers a screen-shake effect on the player camera for large explosions or heavy impacts.
+
+<img width="480" height="696" alt="SShaker Properties" src="https://github.com/user-attachments/assets/af4d10b6-19b0-47a4-8471-5b1f24e9b7e3"/>
+
+In the `ShakeEvents` property, you can define one or more shake configurations that trigger when specific actors send events. To set it up, create at least one entry in the `ShakeEvents` array by pressing the `Add` button.
+
+| Property      | Description                                                                                                                                           |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `bShake`      | Enables or disables camera shake effects. Set `bShake=True` to allow shakes when the event sender matches.                                            |
+| `bTilt`       | Enables or disables camera tilt effects. Set `bTilt=True` to allow tilts when the event sender matches.                                               |
+| `EventSender` | Specifies the actor that must trigger the event for the shaker to respond. If the event comes from a different actor, the shaker ignores it.          |
+| `FadeOut`     | Duration in seconds over which the effect fades out after being applied.                                                                              |
+| `speed`       | How quickly the effect reaches its target value. Higher values are faster.                                                                            |
+| `strenght`    | The intensity of the effect. Higher values are stronger.                                                                                              |
+| `Zone`        | Specifies a `ZoneInfo` to which the effect applies. If the player is not in the specified zone, the effect will not occur even if the sender matches. |
