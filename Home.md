@@ -7,6 +7,7 @@ Splinter Cell: Chaos Theory Versus is based on Unreal 2 technology, those famili
 - [Game Modes](Game-Modes)
 - [Map Settings](Map-Settings)
 - [Level Properties](Level-Properties)
+- [Vision Mode Properties](Vision-Mode-Properties)
 - [Geometric Event (GE)](Geometric-Event-(GE))
 - [Events](Events)
 - [Alarms](Alarms)
