@@ -81,7 +81,19 @@ This material is assigned on the Light actor in the `EchelonLighting` category u
 
 <img width="480" height="568" alt="Light Properties" src="https://github.com/user-attachments/assets/633662c6-9d29-42fc-abb1-0747924e1645"/>
 
+## Material Operations
+SCCT Versus adds several new right-click operations in the Texture Browser for working with materials:
+
+<img width="304" height="298" alt="Material Operations" src="https://github.com/user-attachments/assets/62be9c1d-4407-4f1b-8078-903eb30c199b" />
 
 
+| Operation                                    | Description                                                                                        |
+|----------------------------------------------|----------------------------------------------------------------------------------------------------|
+| **Select surfaces or SM with this material** | Highlights all surfaces or Static Meshes in the level using the selected material.                 |
+| **See materials that use this material**     | Lists all materials that reference the selected material, helping identify dependencies or usage.  |
+| **Replace Material**                         | Replaces the selected material with another material across all surfaces that use it.              |
+| **Replace NULL References**                  | Finds and replaces surfaces or meshes that reference a missing (NULL) material.                    |
 
+> [!NOTE]
+> Exporting DirectDraw (.dds) textures from the Texture Browser does not work in this editor, as Ubisoft broke this functionality.
 
