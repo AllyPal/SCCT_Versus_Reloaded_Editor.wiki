@@ -141,3 +141,15 @@ By default, sprinklers can be damaged, which will also activate them. To prevent
 `SFlaque` (French for "puddle") is a predefined puddle actor, primarily used by `SSprinkler` when activated. It produces splashes and electrocutes anyone standing on it if a Spy tases it. Similarly, any BSP surface or static mesh material with `SurfaceType` set to `SURFACE_MediumWater` will inherit these behaviors, behaving like an `SFlaque.`
 
 Simply place the actor where you want a puddle. You can resize it using the `DrawScale` or `DrawScale3D` settings under the `Display` category if needed.
+
+## SBallTrap
+`SBallTrap` is likely not something you will use in a typical map. When activated by an event, this actor begins throwing a specified projectile class, such as frag grenades.
+
+<img width="480" height="456" alt="SBallTrap Properties" src="https://github.com/user-attachments/assets/1cd7f29e-9f95-4773-a6cc-d7baa9ebf2f9"/>
+
+| Property          | Description                                                        |
+|-------------------|--------------------------------------------------------------------|
+| `fFireRate`       | Adjusts how frequently the trap fires the projectile while active. |
+| `iVelocityMax`    | The maximum velocity the projectile can be thrown at.              |
+| `iVelocityMin`    | The minimum velocity the projectile can be thrown at.              |
+| `ProjectileClass` | The type of projectile that will be thrown.                        |
