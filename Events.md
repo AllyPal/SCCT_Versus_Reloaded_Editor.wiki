@@ -88,3 +88,14 @@ In the `ShakeEvents` property, you can define one or more shake configurations t
 | `speed`       | How quickly the effect reaches its target value. Higher values are faster.                                                                            |
 | `strenght`    | The intensity of the effect. Higher values are stronger.                                                                                              |
 | `Zone`        | Specifies a `ZoneInfo` to which the effect applies. If the player is not in the specified zone, the effect will not occur even if the sender matches. |
+
+# SNotifyNoise
+`SNotifyNoise` is an actor that generates noises displayed on the Mercenary's reticle.
+
+<img width="480" height="440" alt="SNotifyNoise Properties" src="https://github.com/user-attachments/assets/3cd88ce9-5105-482f-bec2-da25ac424ccd"/>
+
+| Property         | Description                                                                                                                                                                                                         |
+|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `bEnabled`       | Determines whether the actor is active when the level starts. Can also be activated or deactivated via Trigger/Untrigger events.                                                                                    |
+| `fIntensity`     | Intensity of the noise. Values of 0.01 or lower will not appear on the Mercenary reticle. Maximum is 1.0, which reaches the ~15 meter detection range. Lower values reduce how far the noise is visible on the HUD. |
+| `fTimeRateInSec` | Interval, in seconds, at which the noise updates or triggers on the Mercenary reticle.                                                                                                                              |
