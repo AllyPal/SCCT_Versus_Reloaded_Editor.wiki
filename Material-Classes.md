@@ -94,6 +94,15 @@ SCCT Versus adds several new right-click operations in the Texture Browser for w
 | **Replace Material**                         | Replaces the selected material with another material across all surfaces that use it.              |
 | **Replace NULL References**                  | Finds and replaces surfaces or meshes that reference a missing (NULL) material.                    |
 
+### Find and Replace Material
+The Find and Replace Material operation allows you to replace a material on either BSP or StaticMeshes, depending on which option you select. First, select the material you want to replace, then choose the material to replace it with.
+
+<img width="568" height="178" alt="Find and Replace Material" src="https://github.com/user-attachments/assets/7d5f4ae8-fb12-4ca6-8595-e2c6bb402d7c"/>
+
+Replacing a material on StaticMeshes directly modifies the StaticMesh package, not your map. Avoid doing this on original game packages; if you replace a material in one of your own packages, make sure to re-save the StaticMesh package after making the change.
+
 > [!NOTE]
 > Exporting DirectDraw (.dds) textures from the Texture Browser does not work in this editor, as Ubisoft broke this functionality.
+
+
 
