@@ -52,12 +52,15 @@ The `SMagicEvent` actor is useful for creating scripted events. It allows a sing
 
 To set it up, create at least one `EventGroup` in the `Groups` section by pressing the Add button, then add one or more event entries in the property list.
 
-| Property | Description                                                                                        |
-|----------|----------------------------------------------------------------------------------------------------|
-| `Delay`  | Time between when the SMagicEvent receives an event and when the event is sent.                    |
-| `Event`  | Name of the event to send. Each SMagicEvent can send multiple events.                              |
-| `Type`   | Type of event to send: `Trigger`, `Untrigger`, `TriggerUntrigger` (alternates between Trigger and Untrigger, starting with Trigger), or `UntriggerTrigger` (alternates between Untrigger and Trigger, starting with Untrigger).                         |
-| `ValidOn`| Determines whether this event is sent when the SMagicEvent receives a `Trigger` or an `Untrigger`. |
+| Property | Description                                                                                                                                                                                                                                                                    |
+|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `Delay`  | Time between when the SMagicEvent receives an event and when the event is sent.                                                                                                                                                                                                |
+| `Event`  | Name of the event to send. Each SMagicEvent can send multiple events.                                                                                                                                                                                                          |
+| `Type`   | Type of event to send: `Trigger`, `Untrigger`, `TriggerUntrigger` (alternates between Trigger and Untrigger, starting with Trigger), or `UntriggerTrigger` (alternates between Untrigger and Trigger, starting with Untrigger).                                                |
+| `ValidOn`| Determines whether this event is sent when the SMagicEvent receives a `Trigger` or an `Untrigger`.                                                                                                                                                                             |
+| `Repeat` | Controls whether the `EventGroup` can be triggered multiple times: `0` allows repeating, `1` prevents it.                                                                                                                                                                      |
+| `Sequence` | If `True`, the group will trigger one event per activation in sequence rather than triggering all events at once. Each time the `SMagicEvent` receives a trigger, the next event in the list is called. Once the end of the list is reached, it loops back to the beginning. |
+| `StopActor` | Specifies an actor that, if it triggers this `SMagicEvent` while it’s running, will abort any remaining events that haven't been called yet.                                                                                                                                |
 
 ## SMessageTrigger
 `SMessageTrigger` displays a large HUD message to both the Spy and Mercenary. It is primarily used in sector-based maps, for example, to notify players when a new sector is activated, such as "Go to Sector 2."
