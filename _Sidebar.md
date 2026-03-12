@@ -19,3 +19,4 @@
 - [Zones and Volumes](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Zones-and-Volumes)
 - [SoftBody Actors](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/SoftBody-Actors)
 - [Map Tutorials](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Map-Tutorials)
+- [Map Packaging](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Map-Packaging)
