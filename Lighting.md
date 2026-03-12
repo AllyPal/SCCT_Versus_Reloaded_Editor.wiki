@@ -35,11 +35,11 @@ To add a Static Light, simply right-click in the viewport, and select `Add Light
 ### Light Icons
 The editor icon for a light shows which lighting systems it affects.
 
-| Icon | Description |
-|------|-------------|
-| <img width="32" height="32" alt="S Light" src="https://github.com/user-attachments/assets/a08e91cc-f207-4ca9-a330-2660fb16f47f"/> | **Static lighting:** The light contributes to baked lighting (`bApplyToStaticLighting=True`). |
-| <img width="32" height="32" alt="G Light" src="https://github.com/user-attachments/assets/cc5f6ea9-a8ae-416c-9ce8-e9a99dec2309"/> | **Gameplay lighting:** The light affects gameplay actors (`bApplyToInGameLighting=True`). |
-| <img width="32" height="32" alt="SG Light" src="https://github.com/user-attachments/assets/1037a894-16b3-48c5-8936-dd5752d91158"/> | **Static + gameplay lighting:** The light affects both baked lighting and gameplay actors (`bApplyToStaticLighting=True`, `bApplyToInGameLighting=True`). |
+| Icon                                                                                                                 | Description                                                                                                                                                            |
+|----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <img width="32" height="32" alt="S Light" src="https://github.com/user-attachments/assets/a08e91cc-f207-4ca9-a330-2660fb16f47f"/>  | **Static lighting:** The light contributes to baked lighting (`bApplyToStaticLighting=True`).                                                            |
+| <img width="32" height="32" alt="G Light" src="https://github.com/user-attachments/assets/cc5f6ea9-a8ae-416c-9ce8-e9a99dec2309"/>  | **In-game lighting:** The light affects gameplay actors (`bApplyToInGameLighting=True`).                                                                 |
+| <img width="32" height="32" alt="SG Light" src="https://github.com/user-attachments/assets/1037a894-16b3-48c5-8936-dd5752d91158"/> | **Static + in-game lighting:** The light affects both baked lighting and gameplay actors (`bApplyToStaticLighting=True`, `bApplyToInGameLighting=True`). |
 
 #### Light Effect
 These are the most commonly used `LightEffect` types. Some other options are legacy effects from earlier Unreal Engine builds and no longer function correctly, these are the only ones you should generally use, avoid the others.
@@ -153,3 +153,12 @@ Adjust the Xbox value to control lightmap resolution: lower values generate high
 For most surfaces, the default `32.0` is sufficient. To get more detailed baked lighting, lower the value (the highest resolution is `1.0`) and preview the results by rebuilding the map's lighting.
 
 The `Select Matching Surfs` button selects all surfaces that share the current lightmap value. For example, if the current surface has a value of `32.0`, pressing this button will select every surface with `32.0`.
+
+## Select Lights
+From the top menu, go to `Edit` and choose `Select Lights...` to open a dialog listing all lights in your map.
+
+<img width="314" height="458" alt="Select Lights..." src="https://github.com/user-attachments/assets/ee34aa5c-8c8a-41f3-bf7c-f25686b1bdff"/>
+
+You can select from a variety of flags to filter lights by type. Choosing `None` shows lights with no lighting enabled, which are considered invalid and can be removed or fixed. While lights are ticked, press `Select` to select all ticked lights.
+
+<img width="256" height="582" alt="Select Lights" src="https://github.com/user-attachments/assets/386cc5f9-fd76-46de-9c65-66d3b7b0a9c2"/>
