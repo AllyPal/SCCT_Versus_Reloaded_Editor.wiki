@@ -19,5 +19,6 @@
   - [Level Ingredients](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Level-Ingredients)
 - [Zones and Volumes](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Zones-and-Volumes)
 - [SoftBody Actors](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/SoftBody-Actors)
+- [Animated Meshes](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Animated-Meshes)
 - [Map Tutorials](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Map-Tutorials)
 - [Map Packaging](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Map-Packaging)
