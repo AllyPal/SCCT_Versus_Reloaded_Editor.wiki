@@ -11,6 +11,7 @@
 - [Movers](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Movers)
   - [Elevators](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Elevators)
 - [Lighting](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Lighting)
+- [Material Classes](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Material-Classes)
 - [Sounds](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Sounds)
 - [Gameplay Objects](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Gameplay-Objects)
   - [Buttons and Hacking Panels](https://github.com/AllyPal/SCCT_Versus_Reloaded_Editor/wiki/Buttons-and-Hacking-Panels)
