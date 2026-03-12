@@ -57,3 +57,18 @@ Volumes always override the location name assigned from the `ZoneInfo` when the 
 | `m_RainMatScale`      | Scaling factor for the rain material.                                                                                                                                                             |
 | `m_RainThickness`     | Visual thickness of the rain.                                                                                                                                                                     |
 
+## SAlarmZoneInfo
+`SAlarmZoneInfo` is a modified version of `ZoneInfo` that can automatically detect intruding Spies when they enter the zone.
+
+Ubisoft never used this actor in their final maps, and it is generally not recommended for use in maps. A better approach is to use a `Volume` with an `SVolumetricSensor`, which provides more flexible detection behavior.
+
+One unusual behavior of `SAlarmZoneInfo` is that if a Mercenary is inside the zone when a Spy enters, the alarm will not fully activate. The alarm message still appears, but linked events will not trigger, and any objective triggers or movers will not lock.
+
+Additionally, detection is based on the **player camera** entering the zone rather than the Spy character itself, which can feel misleading to players.
+
+<img width="480" height="348" alt="SAlarmZoneInfo Properties" src="https://github.com/user-attachments/assets/cbf58dcf-6745-44eb-bcdb-b56a5b819a7d"/>
+
+
+| Property           | Description                                                                           |
+|--------------------|---------------------------------------------------------------------------------------|
+| `bDetectIntruders` | If `True`, the zone detects Spies entering the area and sends a trigger for an alarm. |
