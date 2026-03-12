@@ -70,7 +70,7 @@ To make a light dynamic, set `bDynamicLight=True` in the `Lighting` category.
 These lights update in real time, do not cast shadows, and can pass through walls and floors up to their `LightRadius`. Because they are calculated in real time, using many dynamic lights can also impact performance.
 
 > [!TIP]
-> To prevent a dynamic light from affecting areas outside its intended space, set `bAffectOwnZoneOnly=True` and split your level into zones. This ensures the light won’t pass through walls or floors into other zones.
+> To prevent a dynamic light from affecting areas outside its intended space, set `bAffectOwnZoneOnly=True` and split your level into zones. This ensures the light won't pass through walls or floors into other zones.
 
 ### Echelon Lights
 
@@ -98,6 +98,11 @@ Once this effect is enabled, the standard `Lighting` properties are no longer us
 
 > [!IMPORTANT]
 > Echelon Lights will **not affect objects using textures with an alpha channel**.
+
+> [!TIP]
+>You can view all Echelon Lights in your level by opening `Search for Actors` from the top toolbar. In the dialog, check the box `See Echelon Lights Only` to filter the results.
+>
+> <img width="502" height="285" alt="Search for Actors" src="https://github.com/user-attachments/assets/d29843f4-163e-43b1-b15a-11aea1d91875"/>
 
 #### Lightbeam
 Lightbeams are only available for Echelon Lights and provide a visible projected effect. These properties are found under the light's `LightBeam` category.
@@ -154,7 +159,10 @@ For most surfaces, the default `32.0` is sufficient. To get more detailed baked 
 
 The `Select Matching Surfs` button selects all surfaces that share the current lightmap value. For example, if the current surface has a value of `32.0`, pressing this button will select every surface with `32.0`.
 
-## Select Lights
+## Light Operations
+These are additional UnrealEd operations added by Ubisoft for working with lights in SCCT Versus.
+
+### Select Lights
 From the top menu, go to `Edit` and choose `Select Lights...` to open a dialog listing all lights in your map.
 
 <img width="314" height="458" alt="Select Lights..." src="https://github.com/user-attachments/assets/ee34aa5c-8c8a-41f3-bf7c-f25686b1bdff"/>
@@ -162,3 +170,19 @@ From the top menu, go to `Edit` and choose `Select Lights...` to open a dialog l
 You can select from a variety of flags to filter lights by type. Choosing `None` shows lights with no lighting enabled, which are considered invalid and can be removed or fixed. While lights are ticked, press `Select` to select all ticked lights.
 
 <img width="256" height="582" alt="Select Lights" src="https://github.com/user-attachments/assets/386cc5f9-fd76-46de-9c65-66d3b7b0a9c2"/>
+
+### Modify Selected Lights
+From the top menu, go to `Tools` and choose `Modify Selected Lights` to open a dialog for modifying selected lights.
+
+<img width="530" height="318" alt="Modify Selected Lights" src="https://github.com/user-attachments/assets/553ffe0a-1b3a-4856-af9a-189262125b40"/>
+
+You can add or multiply the selected lights' brightness, saturation, or radius. This is useful for quickly adjusting many lights at once.
+
+<img width="316" height="180" alt="Modify Selected Lights Dialog" src="https://github.com/user-attachments/assets/861ec4ec-f5a4-4d45-8d42-4bed86e16660"/>
+
+### Duplicate Selected Lights as In-Game Lights
+From the top menu, go to `Tools` and choose `Duplicate Selected Lights as In-Game Lights`.
+
+<img width="316" height="180" alt="Duplicate Selected Lights as In-Game Lights Dialog" src="https://github.com/user-attachments/assets/3574ac80-8580-4e6b-92eb-a7b1f313194d"/>
+
+This works similarly to **Modify Selected Lights**, but instead of modifying the original lights, it duplicates them as In-Game Lights while applying the same add or multiply adjustments to brightness, saturation, or radius.
