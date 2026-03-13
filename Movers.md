@@ -50,7 +50,6 @@ You can create additional keyframes the same way by selecting another key and mo
 <img width="480" height="856" alt="Mover Properties" src="https://github.com/user-attachments/assets/1f4c2662-fed2-43dc-9e7b-1c747eeb2c54"/>
 
 ## Common Mover Properties
-
 | Property            | Description |
 |---------------------|------------------------------------------------------------------------------------------------|
 | `KeyNum`            | The keyframe currently being viewed or edited. Changing this value moves the mover to that stored position. This is the same as selecting a keyframe from the mover's right-click context menu.                                                        |
