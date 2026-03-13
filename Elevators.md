@@ -20,9 +20,10 @@ For each floor, add a subsection and assign the external doors (`Mover`) along w
 
 Assign the controlling switches for each floor by linking the appropriate `SInterrupteur` actors. This typically includes the switch inside the elevator and any call switches on other floors. In the `SInterrupteur` properties, under the `Interaction` category, set `TriggerMethode` to `TriggerToggle`, and configure their initial usability according to the elevator’s starting floor.
 
-`Doors` - Add each `Mover` needed on this floor to the Doors array.
-
-`Switches` - Link the relevant `SInterrupteur` actors that control the elevator on this floor. This typically includes the switch inside the elevator and any call switches on other floors.
+| Property   | Description                                                                                                                                                                     |
+|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `Doors`    | Add each `Mover` needed on this floor to the Doors array.                                                                                                                       |
+| `Switches` | Link the relevant `SInterrupteur` actors that control the elevator on this floor. This typically includes the switch inside the elevator and any call switches on other floors. |
 
 #### LiftDoors
 Inner elevator doors use the special `SLiftDoor` actor. Each door should have two keyframes, with `Key 0` representing open and `Key 1` representing closed. These doors are linked to the `SLift` movement, and the elevator will not move until all inner doors are closed, ensuring the system remains synchronized.
