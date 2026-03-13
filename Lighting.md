@@ -113,7 +113,7 @@ Lightbeams are only available for Echelon Lights and provide a visible projected
 |------------------------|------------------------------------------------------------------------------------------------------------------------------|
 | `UsesLightBeam`        | Enable lightbeam projection. Set to `True` to activate.                                                                      |
 | `LightBeamMesh`        | Assigns the static mesh used to create the beam. The default is `TestMapStaticM.Accessories.LightBeam`.                      |
-| `LightBeamInitialAlpha`| Sets the initial transparency of the beam. `1` is fully opaque.                                                              |
+| `LightBeamInitialAlpha`| Sets the initial transparency of the beam. `0` is invisible and `255` is fully opaque.                                           |
 | `LightBeamFalloffScale`| Determines how quickly the beam fades with distance. A value of `0.5` means the beam fades out at 50% of the `EchelonRange`. |
 
 ## Unlit
