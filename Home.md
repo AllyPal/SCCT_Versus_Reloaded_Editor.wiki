@@ -1,6 +1,7 @@
-Welcome to the SCCT Versus Reloaded Editor wiki!
+# SCCT Versus Reloaded Editor Wiki
+This wiki documents the Unreal Editor used by Splinter Cell: Chaos Theory Versus, including its differences from stock Unreal Engine 2 and changes introduced by the Reloaded patch.
 
-Splinter Cell: Chaos Theory Versus is based on Unreal 2 technology, those familiar with legacy Unreal map editing will find it easy to use. Many resources are available online that detail how to build your first level. This wiki aims to provide an overview of the specific custom features unique to SCCT Versus.
+SCCT Versus is based on Unreal 2 technology, so those familiar with legacy Unreal map editing should find it easy to use. Many resources are available online for building your first level. This wiki provides an overview of the custom features unique to SCCT Versus.
 
 ## Table of Contents
 - [Spawn Points](Spawn-Points)
