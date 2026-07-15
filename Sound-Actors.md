@@ -38,28 +38,3 @@ To trigger a song that will play when an event is triggered, you will use the `M
 | `bToggle`     | Toggles the sound ON or OFF each time the trigger is activated.    |
 
 The sound itself is assigned in the `Sound` category, just like a standard `AmbientSound` actor.
-
-## UAS Packages
-Ubisoft introduced a custom sound package called `.uas` that is used alongside the normal Unreal `.uax` sound packages. The standard `.uax` packages still store most regular sounds, including short ambient sounds that you would typically play using the `AmbientSound` actor. However, longer ambient tracks and music used by a level are stored in `.uas` packages instead. These packages contain audio encoded using Ogg Vorbis.
-
-Unfortunately, the version of UnrealEd that ships with the game does not include any tools for creating or modifying `.uas` packages, which means new ones cannot be created for custom maps. Because of this limitation, you must reuse an existing package from the stock game by copying it and renaming it to match your map.
-
-When a map loads, the engine automatically searches for a `.uas` package that matches the map's filename inside the `Sounds` directory. For example, if the map file is `AquaD.sdc`, the engine will attempt to load `Sounds\AquaD.uas`. Because the engine only searches for this single package associated with the map name, only one `.uas` package can be used per map.
-
-> [!TIP]
-> Even if your finished map does not use any audio from a `.uas` package, you should still copy `TME30.uas` and rename it to match your map. A `.uas` package is required for the sounds played when objectives are triggered and for the music that plays when winning or losing. `TME30.uas` is recommended simply because it is the smallest `.uas` package included with the game.
-
-### Referencing UAS Sounds
-
-Although the actual audio data is stored in `.uas` packages, the sounds are still referenced through standard `.uax` packages. This means that when you reference a sound in UnrealEd, it will appear to come from a `.uax` package even though the Ogg Vorbis audio is actually stored in the corresponding `.uas` package.
-
-For example, Aquarius references the following sounds:
-
-`Amb_Aqua.Ambiances.aqua_musicA`  
-`Amb_Aqua.Ambiances.aqua_musicB`
-
-<img width="480" height="456" alt="ZoneInfo Properties" src="https://github.com/user-attachments/assets/39baeaf0-02ef-433f-ad64-b5341955f788" />
-
-These sounds appear to belong to the `Amb_Aqua` package, but the actual audio data for them is stored in `AquaD.uas`. In other words, the `.uax` package contains the sound references while the `.uas` package contains the encoded audio data.
-
-Because the sound references exist in the `.uax` package, you can still assign these sounds in UnrealEd even if the corresponding `.uas` package is not present for your map. However, the sound will not actually play in the editor or in-game unless the correct `.uas` package is loaded.
