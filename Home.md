@@ -17,7 +17,7 @@ SCCT Versus is based on Unreal 2 technology, so those familiar with legacy Unrea
 - [Lighting](Lighting)
 - [Material Classes](Material-Classes)
 - [Static Meshes](Static-Meshes)
-- [Sounds](Sounds)
+- [Sound Actors](Sound-Actors)
 - [Gameplay Objects](Gameplay-Objects)
   - [Buttons and Hacking Panels](Buttons-and-Hacking-Panels)
   - [Level Ingredients](Level-Ingredients)
