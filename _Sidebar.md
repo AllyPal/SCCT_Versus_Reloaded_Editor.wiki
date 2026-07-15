@@ -12,7 +12,7 @@
 - [Lighting](Lighting)
 - [Material Classes](Material-Classes)
 - [Static Meshes](Static-Meshes)
-- [Sounds](Sounds)
+- [Sound Actors](Sound-Actors)
 - [Gameplay Objects](Gameplay-Objects)
   - [Buttons and Hacking Panels](Buttons-and-Hacking-Panels)
   - [Level Ingredients](Level-Ingredients)
