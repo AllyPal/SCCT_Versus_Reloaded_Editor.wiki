@@ -24,5 +24,6 @@ SCCT Versus is based on Unreal 2 technology, so those familiar with legacy Unrea
 - [Zones and Volumes](Zones-and-Volumes)
 - [SoftBody Actors](SoftBody-Actors)
 - [Animated Meshes](Animated-Meshes)
+- [Fish](Fish)
 - [Map Tutorials](Map-Tutorials)
 - [Map Packaging](Map-Packaging)
