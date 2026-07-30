@@ -19,5 +19,6 @@
 - [Zones and Volumes](Zones-and-Volumes)
 - [SoftBody Actors](SoftBody-Actors)
 - [Animated Meshes](Animated-Meshes)
+- [Fish](Fish)
 - [Map Tutorials](Map-Tutorials)
 - [Map Packaging](Map-Packaging)
